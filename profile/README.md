@@ -123,9 +123,13 @@ Private Cloud 검증
 
 ## 팀원 구성
 
-<table>
+## 팀원 구성
+
+## 팀원 구성
+
+<table width="100%">
   <tr>
-    <td align="center">
+    <td align="center" width="33.33%">
       <a href="https://github.com/Ba-koD">
         <img src="https://github.com/Ba-koD.png" width="100px;" alt="문경호" />
         <br />
@@ -134,7 +138,7 @@ Private Cloud 검증
       <br />
       <sub>Private Cloud Infrastructure</sub>
     </td>
-    <td align="center">
+    <td align="center" width="33.33%">
       <a href="https://github.com/ahnyewon">
         <img src="https://github.com/ahnyewon.png" width="100px;" alt="안예원" />
         <br />
@@ -143,7 +147,7 @@ Private Cloud 검증
       <br />
       <sub>Model Packaging</sub>
     </td>
-    <td align="center">
+    <td align="center" width="33.33%">
       <a href="https://github.com/Seungmin-Jeong2001">
         <img src="https://github.com/Seungmin-Jeong2001.png" width="100px;" alt="정승민" />
         <br />
@@ -154,7 +158,7 @@ Private Cloud 검증
     </td>
   </tr>
   <tr>
-    <td align="center">
+    <td align="center" width="33.33%">
       <a href="https://github.com/to6044">
         <img src="https://github.com/to6044.png" width="100px;" alt="최호성" />
         <br />
@@ -163,7 +167,7 @@ Private Cloud 검증
       <br />
       <sub>Public Cloud Serving</sub>
     </td>
-    <td align="center">
+    <td align="center" width="33.33%">
       <a href="https://github.com/kimbirdwon">
         <img src="https://github.com/kimbirdwon.png" width="100px;" alt="김세원" />
         <br />
@@ -172,7 +176,7 @@ Private Cloud 검증
       <br />
       <sub>Event-Driven Async Scaling</sub>
     </td>
-    <td align="center">
+    <td align="center" width="33.33%">
       <a href="https://github.com/SooNa6214">
         <img src="https://github.com/SooNa6214.png" width="100px;" alt="신민석" />
         <br />
