@@ -123,10 +123,6 @@ Private Cloud 검증
 
 ## 팀원 구성
 
-## 팀원 구성
-
-## 팀원 구성
-
 <table width="100%">
   <tr>
     <td align="center" width="33.33%">
